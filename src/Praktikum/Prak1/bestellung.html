@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pizzaservice</title>
+  </head>
+  <body>
+    <header>
+      <h1>Bestellung</h1>
+    </header>
+    <section>
+      <h2>Speisekarte</h2>
+      <div>
+        <div>
+          <img src="./assets/salami.png" alt="salami" width="50" height="50" />
+          <p>Pizza Salami</p>
+          <span>- 8.57€ -</span>
+        </div>
+        <div>
+          <img src="./assets/pilze.png" alt="pilze" width="50" height="50" />
+          <p>Pizza Vegetaria</p>
+          <span>- 12.5€ -</span>
+        </div>
+        <div>
+          <img
+            src="./assets/schinken.png"
+            alt="schinken"
+            width="50"
+            height="50"
+          />
+          <p>Pizza Schinken</p>
+          <span>- 11.99€ -</span>
+        </div>
+      </div>
+    </section>
+    <section>
+      <h2>Warenkorb</h2>
+      <div>
+        <form action="https://echo.fbi.h-da.de/">
+          <div>
+            <select name="cart[]" id="cart" size="5" multiple tabindex="1">
+              <option value="1" selected>Salami</option>
+              <option value="2">Vegetaria</option>
+              <option value="3">Schinken</option>
+            </select>
+          </div>
+          <div>12.5€</div>
+          <div>
+            <input
+              type="text"
+              name="adresse"
+              value=""
+              placeholder="Ihre Adresse"
+              tabindex="2"
+            />
+          </div>
+          <div>
+            <button type="reset" tabindex="3" accesskey="d">
+              Alle Löschen
+            </button>
+            <button type="button" tabindex="4" accesskey="l">
+              Auswahl Löschen
+            </button>
+            <button tabindex="5" accesskey="e">Bestellen</button>
+          </div>
+        </form>
+      </div>
+    </section>
+    <footer></footer>
+  </body>
+</html>
